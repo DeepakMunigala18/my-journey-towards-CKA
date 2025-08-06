@@ -1,0 +1,33 @@
+# Basics of Kubernetes 
+This is the basics of the kubernetes before getting full fledged into the full fledged learning
+
+So.., lets understand concepts, terms which included in the Kubernets .. which can aslo knows as K8s
+
+Before going with the Kubernetes lets understand the below Term :
+"Matrix from Hell"
+
+Matrix from hell --> Sounds crazy right... lets dig into it
+
+Assume you are a infrastructure engineer in one of the project XYZ and you four applications in your Tech stach which are NodeJS for frontend, SQLserver for the database, messaging tool like redis and orchestration tool like ansible 
+If we install or configure all the above mentioned tools/softwares in one server then (check the below points)
+1. We have underlying Operating System, and hardware
+2. We have dependenet libraries installed which are being used or supported for such applications. 
+3. so , all the above applcations/software are not needed to have compatability towards current OS version i.e., one application may need one version of OS and another applications need another version of OS and same goes with the libraries and dependecies.
+4. So we need to check or search for the OS which is compatable for all the applications which are mentioned. 
+5. if any updates happend to any of the applications/software then the existing OS may not be compatable with the current updated software 
+   example: if have updated reddis to new version but the current os version is not compatable with the updated version then we need to find the OS which is compatable for the updated reddis version, but if we succeeded in finding that, which may leads to non-compatable issues with the other applications... if we think about one application then another application comes up with the issue or non compatable concerns
+   Then You (as a infra engineer) will get "frustrated"
+
+   the end term "Frustrated" will define the "Matrix from hell" which we seen in the inital. 
+
+Then in the process of finding an optimal solutions, we came across a system which called as "Containers"
+
+Containers
+-----------
+
+Containers (lets say Docker) are almost similar to the Virtual Machines but only difference is in virtual machines we install hypervisor on the top of the Operating system and we create virtual machines where need to install os again and also necessary dependencies and libraries in it. But whereas in docker if we install docker on top of the Operating system , we can create container which usually isolated and independed to each other and they will use the shared OS and kernel in this way , we can run all the applications with minimal usage of the CPU. 
+
+Container Orchestration
+------------------------
+
+Managing all the container so that the end user will have the application upend running on their systems. and kubernetes does all that things for us. 
