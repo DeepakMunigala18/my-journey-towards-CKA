@@ -31,4 +31,15 @@ Container Orchestration
 ------------------------
 
 Managing all the container so that the end user will have the application upend running on their systems. and kubernetes does all that things for us. 
-Kubernest has lot of inbuilt services and its features which helps us in orchestrating the containers ..!!
+Kubernest has lot of inbuilt services and its features which helps us in orchestrating the containers 
+
+Important aspects of the Kubernetes
+1. Pod
+2. Replica set
+3. Deployment 
+
+
+1. Pod: Pod is the smallest unit in the , in which we can have the container. we can have single or multiple containers in one pod, but ideal way of storing the container is storing one container in the Pod.
+
+2. Replica set: 
+   Basically, main motive of every application is to provide uninterrupted services to its consumers, for that we cant have just one instance of the application, we need to adjust the load or number of applications based on the requests we get from the users, for that we need to have more than one instance of an application , so generate such replications we use the replica set. 
