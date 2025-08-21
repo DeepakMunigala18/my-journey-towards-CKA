@@ -43,3 +43,30 @@ Important aspects of the Kubernetes
 
 2. Replica set: 
    Basically, main motive of every application is to provide uninterrupted services to its consumers, for that we cant have just one instance of the application, we need to adjust the load or number of applications based on the requests we get from the users, for that we need to have more than one instance of an application , so generate such replications we use the replica set. 
+
+3. Deployment: Deployment is another main important concept of the kubernetes, in which we usually update and roll back the updates in the application so that we can have seamless user experience for the end users. 
+
+example: if we have 10 pods and we want to update them lets say from 1.7 to 1.9.1 
+then older appraoch was is to recreate in which we usually destroy all the application instances and we recreate them, with this approach we lost the application for fewer time and end users wont be able to access the application from their end
+
+where is in the rollouts, we destroy and recreate the applcations one by one so that the user can be able to access another instances from their end 
+
+
+
+Sample yaml defination file 
+===================================
+
+
+apiVersion: v1 or apps/v1
+kind: Pod/ReplicaSet/Deployment
+metadata: 
+      name: < user_defined name >
+      labels :
+          1. < anything you needed>
+          2. 
+          3..... so on..
+
+spec:
+    containers:
+      name: xxxxxx
+      image: xxxxx
